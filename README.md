@@ -4,6 +4,8 @@
 
 A comprehensive benchmarking platform comparing CPU-intensive task performance across **Node.js**, **.NET Core**, and **Golang** with a beautiful Vue.js dashboard for running tests and visualizing results in real-time.
 
+![Performance Arena Dashboard](image.png)
+
 ## Features
 
 - **Multiple CPU-Intensive Tasks**
